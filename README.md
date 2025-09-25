@@ -4,7 +4,7 @@
 > The switch has **two modes**:  
 > - In one position, the LEDs stay **continuously ON**.  
 > - In the other position, the LEDs **blink every 1 second**.
-> It has been **simulated in Tinkercad**, **designed in Fritzing**, and **tested in a physical environment**.
+> It has been **simulated in Fritzing and Tinkercad** and **tested in a physical environment**.
 
 ---
 
